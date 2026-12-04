@@ -1,7 +1,7 @@
 <!-- ===================== CABECERA ===================== -->
 <div align="center">
 
-<img src="assets/pixel-header.svg" alt="Pedro Jesús Rengel - Estudiante de DAM y Técnico SMR" width="100%"/>
+<img src="pixel-header.svg" alt="Pedro Jesús Rengel - Estudiante de DAM y Técnico SMR" width="100%"/>
 
 <br/>
 
