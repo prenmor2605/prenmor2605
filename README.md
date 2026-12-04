@@ -18,7 +18,6 @@
 
 - 🎓 Cursando **Desarrollo de Aplicaciones Multiplataforma (DAM)**
 - 🔧 Graduado en **Sistemas Microinformáticos y Redes (SMR)**: montaje, redes y administración de sistemas
-- 💡 Me gusta combinar el **desarrollo de software** con una base sólida de **sistemas y redes**
 - 🌱 Aprendiendo ahora: **Java (POO)**, **bases de datos** y **desarrollo web**
 - 🎯 Busco prácticas / primera oportunidad en el sector IT
 - 📫 Escríbeme: **pedrorengelmoreno11@gmail.com**
@@ -59,7 +58,6 @@
 | Proyecto | Descripción | Tecnologías |
 |----------|-------------|-------------|
 | 🌐 [**Aplicaciones-Web**](https://github.com/prenmor2605/Aplicaciones-Web) | Prácticas y proyectos de desarrollo web | ![HTML](https://img.shields.io/badge/-HTML-E34F26?style=flat-square) ![CSS](https://img.shields.io/badge/-CSS-1572B6?style=flat-square) |
-| 🐍 [**Python**](https://github.com/prenmor2605/Python) | Ejercicios y pequeños programas en Python | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square) |
 | ☕ [**Java**](https://github.com/prenmor2605/Java) | Programación orientada a objetos y ejercicios | ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square) |
 | 🗄️ [**B.B.D.D**](https://github.com/prenmor2605/B.B.D.D) | Diseño de bases de datos y consultas SQL | ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square) |
 | 🧰 [**Entorno_desarrollo_1DAM**](https://github.com/prenmor2605/Entorno_desarrollo_1DAM) | Entornos de desarrollo y control de versiones | ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square) |
