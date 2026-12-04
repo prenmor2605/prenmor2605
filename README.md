@@ -55,10 +55,7 @@
 
 | Proyecto | Descripción | Tecnologías |
 |----------|-------------|-------------|
-| 🌐 [**Aplicaciones-Web**](https://github.com/prenmor2605/Aplicaciones-Web) | Prácticas y proyectos de desarrollo web | ![HTML](https://img.shields.io/badge/-HTML-E34F26?style=flat-square) ![CSS](https://img.shields.io/badge/-CSS-1572B6?style=flat-square) |
-| ☕ [**Java**](https://github.com/prenmor2605/Java) | Programación orientada a objetos y ejercicios | ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square) |
-| 🗄️ [**B.B.D.D**](https://github.com/prenmor2605/B.B.D.D) | Diseño de bases de datos y consultas SQL | ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square) |
-| 🧰 [**Entorno_desarrollo_1DAM**](https://github.com/prenmor2605/Entorno_desarrollo_1DAM) | Entornos de desarrollo y control de versiones | ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square) |
+| 🌐 [**Aplicaciones-Web**](https://github.com/prenmor2605/Pagina_Proyecto) | Prácticas y proyectos de desarrollo web | ![HTML](https://img.shields.io/badge/-HTML-E34F26?style=flat-square) ![CSS](https://img.shields.io/badge/-CSS-1572B6?style=flat-square) |
 
 ---
 
