@@ -1,9 +1,7 @@
 <!-- ===================== CABECERA ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Pedro%20Jes%C3%BAs%20Rengel&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Estudiante%20de%20DAM%20%C2%B7%20T%C3%A9cnico%20SMR&descAlignY=58&descSize=18" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=4FC3F7&center=true&vCenter=true&width=600&lines=Desarrollo+de+Aplicaciones+Multiplataforma;Graduado+en+Sistemas+Microinform%C3%A1ticos+y+Redes;Java+%C2%B7+Python+%C2%B7+Web+%C2%B7+Bases+de+Datos;Aprendiendo+cada+d%C3%ADa+%F0%9F%9A%80" alt="Typing SVG" />
+<img src="assets/pixel-header.svg" alt="Pedro Jesús Rengel - Estudiante de DAM y Técnico SMR" width="100%"/>
 
 <br/>
 
