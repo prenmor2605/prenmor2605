@@ -71,21 +71,6 @@ Y con **DAM** estoy construyendo la parte de desarrollo: programación, bases de
 
 ---
 
-## 📊 Estadísticas de GitHub
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=prenmor2605&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prenmor2605&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=prenmor2605&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
 ## 🤝 Conecta conmigo
 
 <div align="center">
